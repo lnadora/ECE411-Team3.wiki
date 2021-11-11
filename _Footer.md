@@ -1,0 +1,1 @@
+![](https://github.com/lnadora/ECE411-Team3/blob/main/Assignment%20Documentation/Week7%20Assignment/Team%203%20Week%207%20CAD%20Schematic.pdf)
